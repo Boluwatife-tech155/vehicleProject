@@ -1,6 +1,6 @@
 "use strict";
 // Class implementing the interface
-class Car {
+class n {
     make;
     model;
     year;

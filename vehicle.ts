@@ -8,7 +8,7 @@ interface Vehicle {
 }
 
 // Class implementing the interface
-class Car implements Vehicle {
+class car implements Vehicle {
     make: string;
     model: string;
     year: number;
@@ -25,7 +25,7 @@ class Car implements Vehicle {
 }
 
 // Create an instance
-const myCar = new Car("Toyota", "Corolla", 2024);
+const mycar = new car("Toyota", "Corolla", 2024);
 
 // Call the start method
 myCar.start();
